@@ -15,6 +15,7 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 
 * Only an template OS, not can be used as "product".
 * Generic and suggestive design for an template OS.
+
 ![](http://i.imgur.com/VY5egAn.png)
 
 * Splashscreen API instead of "Starting App" default message.
