@@ -41,9 +41,11 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 * Work Offline in browser.
 
 * App button in topbar.
+
 ![](http://i.imgur.com/wu9lhZb.png)
 
 * Virtual Action buttons.
+
 ![](http://i.imgur.com/O446lRO.png)
 
 * Watch and Listen dedicated menus.
