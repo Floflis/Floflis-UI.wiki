@@ -1,4 +1,4 @@
-WS.js is only one more "OS" project? Not.
+WS.js is only one more "OS" project togheter various? Not.
 
 Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that there was OS.js and that I should give up because it was not anything visionary or innovative, he thought. Closely watching the OS.js and remembering what I have to WS.js, I come exalt differences that have WS.js front OS.js.
 
