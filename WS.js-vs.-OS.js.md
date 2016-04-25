@@ -33,9 +33,11 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 * Work in multi-devices, since smartwatchs to TVs.
 
 * System tray for background running apps.
+
 ![](http://i.imgur.com/u2ulCRt.png)
 
 * User Picture.
+
 ![](http://i.imgur.com/i2joP47.png)
 
 * Work Offline in browser.
@@ -50,6 +52,7 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 
 * Watch and Listen dedicated menus.
 * Can pin and run pinned sites/webapps.
+
 ![](http://i.imgur.com/PN3SJJ3.png)
 
 * Included Store for Apps, Games, Themes and other contents.
