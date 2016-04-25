@@ -25,17 +25,35 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 ![](http://i.imgur.com/RMUZVkI.gif)
 
 * Custom and fun cursors.
+
+
 * Action center with notifications API.
+![](http://i.imgur.com/o5NUmW5.png)
+
 * Work in multi-devices, since smartwatchs to TVs.
+
 * System tray for background running apps.
+![](http://i.imgur.com/u2ulCRt.png)
+
 * User Picture.
+![](http://i.imgur.com/i2joP47.png)
+
 * Work Offline in browser.
+
 * App button in topbar.
+![](http://i.imgur.com/wu9lhZb.png)
+
 * Virtual Action buttons.
+![](http://i.imgur.com/O446lRO.png)
+
 * Watch and Listen dedicated menus.
 * Can pin and run pinned sites/webapps.
+![](http://i.imgur.com/PN3SJJ3.png)
+
 * Included Store for Apps, Games, Themes and other contents.
 * Modern structure for work with other Work Systems in DCRS and be listed in DCRS WS Store.
-* Presence of a Lockscreen.
 
-OS.js - except WS.js - is the best JS OS I've find on web. Then, WS.js is not only one more project.
+* Presence of a Lockscreen.
+![](http://i.imgur.com/3Q3V6Cz.png)
+
+OS.js - except WS.js - is the best JS OS I've found on web. Then, WS.js is not only one more project.
