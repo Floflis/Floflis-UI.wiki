@@ -10,13 +10,13 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 * Only an template OS, not a product.
 * Generic and suggestive design for an template OS.
 * Splashscreen API instead of "Starting App" default message.
-* Don't designed to be The OS, but only one more Work System.
+* Don't designed to be The OS in Javascript, but The Template for work systems (my concept of "OS" design for run in DCRS).
 * File System instead of WS/// protocol in addresses.
-* Show Apps/Games divided in categoryes to easly find all, instead of default hide single icons.
+* Show Apps/Games divided in categoryes to easily find all, instead of default hide single icons.
 * Custom and fun cursors.
 * Action center with notifications API.
-* Work in multi-devices.
-* System tray for background apps.
+* Work in multi-devices, since smartwatchs to TVs.
+* System tray for background running apps.
 * User Picture.
 * Work Offline in browser.
 * App button in topbar.
