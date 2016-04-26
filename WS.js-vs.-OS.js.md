@@ -11,6 +11,7 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 
 * Your experience don't depende on users connected because uses GH Pages server.
 * No might be slightly outdated because is hosted in GH Pages and all updates stable goes directly to `gh-pages` branch.
+
 ![](http://i.imgur.com/VZMNnES.png)
 
 * Only an template OS, not can be used as "product".
