@@ -10,7 +10,7 @@ Recently, a programmer scoffed the WS.js (yet called Modern OS) and said that th
 * All your files are local or from web drives. WS.js don't have an server version for store your files.
 
 * Your experience don't depende on users connected because uses GH Pages server.
-* No might be slightly outdated because is hosted in GH Pages and all updates go directly.
+* No might be slightly outdated because is hosted in GH Pages and all updates stable goes directly to `gh-pages` branch.
 ![](http://i.imgur.com/VZMNnES.png)
 
 * Only an template OS, not can be used as "product".
