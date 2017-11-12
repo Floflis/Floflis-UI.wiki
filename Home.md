@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/BqXKio6g.png)
 
-WS.js is a multi-device and multi-platform work system for browsers, operating systems and devices.
+Screens is a multi-device and multi-platform system for browsers, operating systems and devices.
 
-http://software-js.github.io/WS.js
+https://screensos.github.io/Screens/
